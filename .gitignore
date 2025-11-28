@@ -1,0 +1,20 @@
+Ignore database file (so you don't upload your local test data)
+
+*.db
+event_database.db
+
+Ignore Python cache files
+
+pycache/
+*.py[cod]
+
+Ignore virtual environments
+
+venv/
+env/
+.env
+
+Ignore OS generated files
+
+.DS_Store
+Thumbs.db
